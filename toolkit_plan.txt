@@ -1,0 +1,35 @@
+PERSONAL MINI-TOOLKIT — WEEK 8 FINAL PROJECT
+
+1. MY THREE TOOLS
+
+Tool 1: Simple Calculator
+The calculator allows users to add, subtract, multiply, and divide two numbers.
+Concepts: Variables, input, conditionals, arithmetic, and f-strings.
+
+Tool 2: To-Do List
+The to-do list allows users to add tasks, view their tasks, and remove completed tasks.
+Concepts: Lists, loops, conditionals, and f-strings.
+
+Tool 3: Number Checker
+The number checker asks the user for a number and determines whether it is positive, negative, or zero.
+Concepts: Variables, input, conditionals, and f-strings.
+
+2. EXACT MENU TEXT
+
+===== PERSONAL MINI-TOOLKIT =====
+1. Simple Calculator
+2. To-Do List
+3. Number Checker
+4. Quit
+
+Enter your choice (1-4):
+
+3. CONCEPTS USED
+
+- Variables: Store user choices and numbers.
+- Input/output: Receive information and display results.
+- Conditionals: Make decisions based on user choices.
+- Loops: Keep the menu running and repeat task operations.
+- Lists: Store and update to-do tasks.
+- F-strings: Display friendly messages.
+- Comments: Explain what each tool does.
